@@ -1,0 +1,9 @@
+Application : https://adrienbusca65-star.github.io/Climb-EPS/
+
+Ouvrir le lien sur la tablette, avec une connexion internet lors du premier chargement.
+
+Android : Chrome > menu > Installer l’application (ou Ajouter à l’écran d’accueil).
+iPad/iPhone : Safari > Partager > Sur l’écran d’accueil.
+
+L’installation PWA exige un hébergement HTTPS. Les données restent dans le navigateur
+de l’appareil et ne sont pas synchronisées entre appareils.
